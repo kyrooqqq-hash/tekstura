@@ -6,7 +6,7 @@ import bag_img from "@/public/shopping-bag.svg"
 export default function Header() {
     return (
         <div>
-            <div className="bg-white flex justify-between px-16 items-center p-4">
+            <div className="bg-white flex justify-between px-[16px] items-center p-4">
                 <Link href="#">
                     <Image
                         src={menu_img}
