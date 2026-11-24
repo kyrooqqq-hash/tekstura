@@ -16,9 +16,9 @@ export const products: Product[] = [
         description: "Lorem ipsum dolor sit amet consectetur. Pretium vel quis sed at eget hendrerit ornare et. Donec et ut netus consequat orci nunc nibh. Convallis et integer malesuada auctor massa orci morbi volutpat fusce. Non accumsan tortor sit egestas sollicitudin tincidunt arcu integer elementum.",
         price: 5990,
         image_one: "/iggg.jpg",
-        image_two: "/iggg.jpg",
-        image_three: "/iggg.jpg",
-        image_four: "/iggg.jpg"
+        image_two: "/iimg.jpeg",
+        image_three: "/iiimg.jpg",
+        image_four: "/immg.jpg"
     },
     {
         id: 2,

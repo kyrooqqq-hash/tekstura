@@ -15,7 +15,7 @@ export default function Header() {
                         height="24px"
                     />
                 </Link>
-                <h1 className="text-black text-[18px]">ТЕКСТУРА</h1>
+                <Link href="/" className="text-black text-[18px]">ТЕКСТУРА</Link>
                 <Link href="#">
                     <Image
                         src={bag_img}

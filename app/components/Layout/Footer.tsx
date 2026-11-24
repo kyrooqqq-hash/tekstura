@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="w-full bg-white flex flex-col">
       <hr/>
       <div className="w-full grid grid-cols-3 items-center px-[16px] py-10">
-        <p className="text-black text-[16px]">© ТЕКСТУРА</p>
+        <Link href="/" className="text-black text-[16px]">© ТЕКСТУРА</Link>
         <nav className="flex justify-center gap-[24px] text-black">
           <Link href="#">Контакты</Link>
           <Link href="#">Возврат</Link>

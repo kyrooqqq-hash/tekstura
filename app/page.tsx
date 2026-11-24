@@ -1,6 +1,4 @@
 import Image from "next/image";
-import Header from "./components/Layout/Header";
-import Footer from "./components/Layout/Footer";
 import Card from "./components/UI/Card";
 import { products } from "./data/products";
 
