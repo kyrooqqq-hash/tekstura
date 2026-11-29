@@ -5,6 +5,8 @@ import { products } from "@/app/data/products";
 import Size from "@/app/components/UI/Size";
 import Color from "@/app/components/UI/Color";
 import Description from "@/app/components/UI/description";
+import SizeGuide from "@/app/components/UI/setka";
+import Korzina_two from "@/app/components/UI/Korzina_two";
 
 export const instant = false;
 
@@ -32,13 +34,13 @@ export default async function CardPage({ params }: Props) {
     ];
 
     return(
-        <div className="bg-white w-full px-[16px] py-[48px] flex flex-row gap-[128px]">
-            <div className="">
+        <div className="bg-white w-full px-4 md:px-[16px] py-6 md:py-[48px] flex flex-col md:flex-row gap-10 md:gap-[128px]">
+            <div className="w-full md:w-1/2">
                 <ProductGallery images={GalleryImage} name={prod.name}/>
-            </div>
-            <div className=" flex flex-col gap-[24px]">
+            </div >
+            <div className="flex flex-col gap-6 md:gap-[24px] md:w-1/2 w-full">
                 <div className="text-black">
-                    <p className="text-[32px] leading-[1.2]">{prod.name}</p>
+                    <h1 className="text-2xl md:text-[32px] leading-[1.2] font-medium">{prod.name}</h1>
                     <p className=" text-[#636361]">SKU: SKU0010</p>
                 </div>
                 <div className="flex flex-col text-black italic">
@@ -51,7 +53,7 @@ export default async function CardPage({ params }: Props) {
                         <div className="text-[16px] flex">
                             <Size/>
                         </div>
-                        <Link href="#" className="text-[#0000C5] underline">Размерная сетка</Link>    
+                        <SizeGuide />  
                     </div>
                     <div className="text-black flex flex-col gap-[8px]">
                         <p className="text-[16px] font-bold">Цвета</p>
@@ -62,7 +64,7 @@ export default async function CardPage({ params }: Props) {
                 </div>
                 <hr className="w-[550px]" />
                 <div>
-                    <button className="text-white cursor-pointer text-[16px] flex items-center justify-center bg-black w-[550px] h-[48px] rounded-2xl">В корзину</button>
+                    <Korzina_two/>
                 </div>
                 <hr className="w-[550px]" />
                 <div>

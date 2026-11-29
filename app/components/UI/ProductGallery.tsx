@@ -12,8 +12,8 @@ export default function ProductGallery({ images, name }: ProductGalleryProps) {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <div className="flex flex-row gap-[128px] w-full items-center">
-      <div className="flex flex-col gap-3">
+    <div className="flex flex-col-reverse md:flex-row gap-4 md:gap-[128px] w-full items-center">
+      <div className="hidden md:flex flex-col gap-3">
         {images.map((img, index) => (
           <button
             key={index}
@@ -33,7 +33,7 @@ export default function ProductGallery({ images, name }: ProductGalleryProps) {
           </button>
         ))}
       </div>
-      <div className="relative rounded-2xl w-[550] h-[700] overflow-hidden">
+      <div className="relative w-full max-w-[550px] aspect-[3/4] md:h-[700px] md:aspect-auto rounded-2xl overflow-hidden bg-gray-50">
         <Image
           src={images[activeIndex]}
           alt={name}

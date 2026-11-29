@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <div className="flex flex-col bg-white py-[48px] gap-[64px] px-[16px]">
       <div>
-        <h1 className="text-center text-[100px] text-black">ТЕКСТУРА</h1>
+        <h1 className="text-center text-[100px] text-black max-md:text-[64px]">ТЕКСТУРА</h1>
         <h1 className="text-center text-[16px] text-black">MOSCOW</h1>
       </div>
       <div className="max-w-2xl mx-auto">
@@ -17,7 +17,7 @@ export default function Home() {
         </p>
       </div>
       
-      <div className="grid grid-cols-3 gap-8">
+      <div className="grid grid-cols-3 gap-8 max-md:grid-cols-2 gap-6">
         {products.map((product) => (
           <Card key={product.id} product={product} />
         ))}

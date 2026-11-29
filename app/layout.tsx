@@ -11,7 +11,7 @@ export default function RootLayout({
     <html lang="ru">
       <body className="flex flex-col min-h-screen">
         <Header />
-        <main className="flex-grow">
+        <main className="flex-grow bg-white">
           {children}
         </main>
         <Footer/>
